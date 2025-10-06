@@ -1,0 +1,9 @@
+# Dependencias
+node_modules/
+# Secretos
+.env
+# Basura del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
